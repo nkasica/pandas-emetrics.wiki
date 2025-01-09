@@ -9,7 +9,7 @@ Welcome! In this guide, you will find information on the installation and usage 
   - [Processing](#processing)
 
 # Installation
-**fill out when fully published**
+To install `pandas-emetrics`, simply execute `pip install pandas-emetrics` in your environment. This will download `pandas-emetrics` and all necessary dependencies to get started!
 
 # Glossary
 **explicit identifier:** A variable that can directly, uniquely identify an individual. Examples include Name, Social Security Number, and certain types of ID Numbers.
